@@ -1,0 +1,11 @@
+# Ignore these in the root AND all subfolders
+*.aux
+*.log
+*.toc
+*.bbl
+*.blg
+*.out
+*.pdf
+*.synctex.gz
+*.fdb_latexmk
+*.fls

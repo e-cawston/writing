@@ -1,0 +1,53 @@
+\documentclass[12pt, a4paper]{report}
+
+% --- Preamble: Packages and Settings ---
+\usepackage[utf8]{inputenc}    % Language support
+\usepackage[margin=1in]{geometry} % Better margins
+\usepackage{graphicx}          % To include images
+\usepackage{hyperref}          % For clickable Table of Contents
+\usepackage{titlesec}          % For custom chapter/section styles
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers]{natbib}
+\graphicspath{ {./images/} } % This tells LaTeX to look in the 'images' subfolder
+% --- Document Information ---
+
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+     {\Large BBRO \par}
+    
+    \vspace{2cm}
+   {\huge \bfseries Fertilisers and GHG Emissions Review - Working Title  \par}
+    \vfill
+    \begin{flushleft}
+        \textbf{Written by:} Euan Cawston
+    \end{flushleft}
+    \vfill
+    {\large \today \par}
+\end{titlepage}
+
+\pagenumbering{alph} % Use letters for the very first hidden pages
+
+\thispagestyle{empty}
+
+\newpage
+\pagenumbering{roman} % Roman numerals (i, ii, iii) for front matter
+\tableofcontents
+
+\newpage
+\pagenumbering{arabic} % Switch to standard 1, 2, 3 for the actual report
+\include{sections/introduction}
+\include{sections/chapter_1}
+\include{sections/chapter_2}
+\include{sections/chapter_3}
+\include{sections/conclusions}
+
+\newpage
+\bibliographystyle{plainnat}
+\bibliography{references} 
+
+\end{document}
