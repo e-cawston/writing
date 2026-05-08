@@ -1,4 +1,4 @@
-%% Creator: Inkscape 1.4 (86a8ad7, 2024-10-11), www.inkscape.org
+%% Creator: Inkscape 1.2.2 (b0a8486541, 2022-12-01), www.inkscape.org
 %% PDF/EPS/PS + LaTeX output extension by Johan Engelen, 2010
 %% Accompanies image file 'synthetic_pie_chart.pdf' (pdf, eps, ps)
 %%
@@ -38,7 +38,7 @@
   \newcommand*\fsize{\dimexpr\f@size pt\relax}%
   \newcommand*\lineheight[1]{\fontsize{\fsize}{#1\fsize}\selectfont}%
   \ifx\svgwidth\undefined%
-    \setlength{\unitlength}{504bp}%
+    \setlength{\unitlength}{216bp}%
     \ifx\svgscale\undefined%
       \relax%
     \else%
@@ -50,21 +50,20 @@
   \global\let\svgwidth\undefined%
   \global\let\svgscale\undefined%
   \makeatother%
-  \begin{picture}(1,0.85714286)%
+  \begin{picture}(1,2)%
     \lineheight{1}%
     \setlength\tabcolsep{0pt}%
     \put(0,0){\includegraphics[width=\unitlength,page=1]{synthetic_pie_chart.pdf}}%
-    \put(0.2643254,0.37281745){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{52.2\%}\end{tabular}}}}%
-    \put(0.53501983,0.29696431){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{26.1\%}\end{tabular}}}}%
-    \put(0.53501983,0.46902778){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{13\%}\end{tabular}}}}%
-    \put(0.4534127,0.52664681){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{8.7\%}\end{tabular}}}}%
-    \put(0.79734124,0.45900793){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{Category}\end{tabular}}}}%
+    \put(0.43412035,0.99925924){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{52.2\%}\end{tabular}}}}%
+    \put(0.77578707,1.07513887){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{26.1\%}\end{tabular}}}}%
+    \put(0.70162038,1.27217589){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{13\%}\end{tabular}}}}%
+    \put(0.60013891,1.32902781){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{8.7\%}\end{tabular}}}}%
+    \put(0.31050926,0.62800923){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{Category}\end{tabular}}}}%
     \put(0,0){\includegraphics[width=\unitlength,page=2]{synthetic_pie_chart.pdf}}%
-    \put(0.84349205,0.42099205){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Synthetic\end{tabular}}}}%
-    \put(0.84349205,0.38670634){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Unspecified\end{tabular}}}}%
-    \put(0.84349205,0.35242063){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Non-synthetic\end{tabular}}}}%
-    \put(0.84349205,0.31813491){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Blended\end{tabular}}}}%
-    \put(0.41315476,0.77017857){\color[rgb]{0.4,0.4,0.4}\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}n = 23 fertiliser types\end{tabular}}}}%
-    \put(0.41315472,0.80367063){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{Global Fertiliser Items by Production Category}\end{tabular}}}}%
+    \put(0.41814815,0.53925931){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Synthetic\end{tabular}}}}%
+    \put(0.41814815,0.45925932){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Unspecified\end{tabular}}}}%
+    \put(0.41814815,0.37925932){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Non-synthetic\end{tabular}}}}%
+    \put(0.41814815,0.29925933){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Blended\end{tabular}}}}%
+    \put(0.50000002,1.66273149){\color[rgb]{0.4,0.4,0.4}\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}n = 23 fertiliser types\end{tabular}}}}%
   \end{picture}%
 \endgroup%

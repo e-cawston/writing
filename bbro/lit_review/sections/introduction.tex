@@ -11,23 +11,21 @@ Although reviews have previosuly assessed the costs of fertiliser usage, a more 
 
 \begin{figure}[htbp]
     \centering
-    \begin{subfigure}[t]{\textwidth}
+    \begin{subfigure}[t]{0.55\textwidth}
         \centering
-        \def\svgwidth{0.85\textwidth} % leave margins so labels don't clip
-        {\footnotesize \import{images/}{global_production_bar_chart.pdf_tex}}
-        \caption{Global production by fertilizer type}
+        \caption{{)}} % A) appears here
         \label{fig:bar}
-    \end{subfigure}
-
-    \vspace{1.5em} % gap between panels
-
-    \begin{subfigure}[t]{\textwidth}
+        \def\svgwidth{\textwidth}
+        {\footnotesize \import{images/}{global_production_bar_chart.pdf_tex}}
+    \end{subfigure}%
+    \hfill
+    \begin{subfigure}[t]{0.4\textwidth}
         \centering
-        \def\svgwidth{0.85\textwidth}
-        {\footnotesize \import{images/}{synthetic_pie_chart.pdf_tex}}
-        \caption{Proportion of items by category}
+        \caption{{)}} % B) appears here
         \label{fig:pie}
+        \def\svgwidth{\textwidth}
+        {\footnotesize \import{images/}{synthetic_pie_chart.pdf_tex}}
     \end{subfigure}
-    \caption{Global fertiliser production metrics.}
+    \caption{Global fertiliser production metrics. \textbf{\subref{fig:bar})} Global production by fertilizer type. \textbf{\subref{fig:pie})} Proportion of items by category.}
     \label{fig:categories}
 \end{figure}

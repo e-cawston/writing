@@ -8,12 +8,13 @@
 \usepackage{titlesec}          % For custom chapter/section styles
 \usepackage{caption}
 \usepackage{subcaption}
-\usepackage{xcolor}
-\usepackage[numbers]{natbib}
+\captionsetup[subfigure]{labelformat=simple, labelsep=none, position=top, font=bf, justification=raggedright, singlelinecheck=false, aboveskip=4pt}
 \usepackage[nottoc]{tocbibind}
 \usepackage{color} % often needed for pdf_tex files
 \usepackage{import} % helps with paths, optional but safer
+\usepackage{natbib} % for \citep and \citet
 \graphicspath{ {./images/} } % This tells LaTeX to look in the 'images' subfolder
+
 % --- Document Information ---
 
 
