@@ -54,16 +54,15 @@
     \lineheight{1}%
     \setlength\tabcolsep{0pt}%
     \put(0,0){\includegraphics[width=\unitlength,page=1]{synthetic_pie_chart.pdf}}%
-    \put(0.43412035,0.99925924){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{52.2\%}\end{tabular}}}}%
-    \put(0.77578707,1.07513887){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{26.1\%}\end{tabular}}}}%
-    \put(0.70162038,1.27217589){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{13\%}\end{tabular}}}}%
-    \put(0.60013891,1.32902781){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{8.7\%}\end{tabular}}}}%
-    \put(0.31050926,0.62800923){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}\textbf{Category}\end{tabular}}}}%
+    \put(0.67462964,1.03898147){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{66.2\%}\end{tabular}}}}%
+    \put(0.30018517,1.14532407){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{19\%}\end{tabular}}}}%
+    \put(0.27069445,1.43666667){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{8.8\%}\end{tabular}}}}%
+    \put(0.42962964,1.5076389){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}\textbf{6\%}\end{tabular}}}}%
     \put(0,0){\includegraphics[width=\unitlength,page=2]{synthetic_pie_chart.pdf}}%
-    \put(0.41814815,0.53925931){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Synthetic\end{tabular}}}}%
-    \put(0.41814815,0.45925932){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Unspecified\end{tabular}}}}%
-    \put(0.41814815,0.37925932){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Non-synthetic\end{tabular}}}}%
-    \put(0.41814815,0.29925933){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Blended\end{tabular}}}}%
-    \put(0.50000002,1.66273149){\color[rgb]{0.4,0.4,0.4}\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}n = 23 fertiliser types\end{tabular}}}}%
+    \put(0.46587962,0.59472218){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Synthetic\end{tabular}}}}%
+    \put(0.46587962,0.51138885){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Non-synthetic\end{tabular}}}}%
+    \put(0.46587962,0.42805552){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Unspecified\end{tabular}}}}%
+    \put(0.46587962,0.34472218){\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}Blended\end{tabular}}}}%
+    \put(0.5,1.66509261){\makebox(0,0)[t]{\lineheight{1.25}\smash{\begin{tabular}[t]{c}Total: 226,303,420 tonnes\end{tabular}}}}%
   \end{picture}%
 \endgroup%

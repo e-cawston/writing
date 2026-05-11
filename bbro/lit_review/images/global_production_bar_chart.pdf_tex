@@ -54,36 +54,36 @@
     \lineheight{1}%
     \setlength\tabcolsep{0pt}%
     \put(0,0){\includegraphics[width=\unitlength,page=1]{global_production_bar_chart.pdf}}%
-    \put(0.89409722,1.21017361){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}\textbf{66.4}\end{tabular}}}}%
-    \put(0.65187502,1.16076389){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}\textbf{37.5}\end{tabular}}}}%
-    \put(0.56520833,1.11135417){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}\textbf{27.2}\end{tabular}}}}%
-    \put(0.47756942,1.06194444){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}15.3\end{tabular}}}}%
-    \put(0.46819443,1.01256945){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}14.2\end{tabular}}}}%
-    \put(0.44760418,0.96315972){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}11.8\end{tabular}}}}%
-    \put(0.44149306,0.91375001){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}11.0\end{tabular}}}}%
-    \put(0.43013888,0.86437501){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}9.9\end{tabular}}}}%
-    \put(0.40163194,0.81496527){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}6.4\end{tabular}}}}%
-    \put(0.40079861,0.76555554){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}6.3\end{tabular}}}}%
-    \put(0.3925,0.71614583){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}5.4\end{tabular}}}}%
-    \put(0.38527777,0.66677083){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}4.5\end{tabular}}}}%
-    \put(0.37819444,0.61736112){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}3.6\end{tabular}}}}%
-    \put(0.37569443,0.56795141){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}3.4\end{tabular}}}}%
-    \put(0.3560764,0.51857641){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}1.0\end{tabular}}}}%
-    \put(0.35510416,0.46916665){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.9\end{tabular}}}}%
-    \put(0.35465278,0.41975694){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.8\end{tabular}}}}%
-    \put(0.35038196,0.37034723){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.3\end{tabular}}}}%
-    \put(0.34868055,0.32097223){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.1\end{tabular}}}}%
-    \put(0.34861112,0.27156247){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.1\end{tabular}}}}%
-    \put(0.3482986,0.22215282){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.1\end{tabular}}}}%
-    \put(0.34784722,0.17277781){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.0\end{tabular}}}}%
-    \put(0.3476389,0.12336805){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.0\end{tabular}}}}%
+    \put(0.88913197,1.21017361){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}\textbf{66.4235}\end{tabular}}}}%
+    \put(0.64690971,1.16076389){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}\textbf{37.5038}\end{tabular}}}}%
+    \put(0.56027778,1.11135417){\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}\textbf{27.1590}\end{tabular}}}}%
+    \put(0.48253473,1.06194444){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}15.3170\end{tabular}}}}%
+    \put(0.47315974,1.01256945){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}14.1971\end{tabular}}}}%
+    \put(0.45253473,0.96315972){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}11.7633\end{tabular}}}}%
+    \put(0.44642364,0.91375001){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}11.0343\end{tabular}}}}%
+    \put(0.43510416,0.86437501){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}9.8504\end{tabular}}}}%
+    \put(0.40656249,0.81496527){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}6.4456\end{tabular}}}}%
+    \put(0.40572916,0.76555554){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}6.3473\end{tabular}}}}%
+    \put(0.39746528,0.71614583){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}5.3580\end{tabular}}}}%
+    \put(0.39020832,0.66677083){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}4.4941\end{tabular}}}}%
+    \put(0.38312499,0.61736112){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}3.6476\end{tabular}}}}%
+    \put(0.38065971,0.56795141){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}3.3503\end{tabular}}}}%
+    \put(0.36104168,0.51857641){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}1.0088\end{tabular}}}}%
+    \put(0.36003473,0.46916665){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.8910\end{tabular}}}}%
+    \put(0.35961805,0.41975694){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.8399\end{tabular}}}}%
+    \put(0.35534721,0.37034723){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.3284\end{tabular}}}}%
+    \put(0.3536111,0.32097223){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.1239\end{tabular}}}}%
+    \put(0.35333334,0.27156247){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.1144\end{tabular}}}}%
+    \put(0.35326388,0.22215282){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.0802\end{tabular}}}}%
+    \put(0.35277777,0.17277781){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.0252\end{tabular}}}}%
+    \put(0.35256945,0.12336805){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[lt]{\lineheight{1.25}\smash{\begin{tabular}[t]{l}0.0001\end{tabular}}}}%
     \put(0.32638889,0.12281248){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Other NK\end{tabular}}}}%
     \put(0.32638889,0.17222224){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Sodium nitrate\end{tabular}}}}%
     \put(0.32638889,0.22159725){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Other K fert.\end{tabular}}}}%
     \put(0.32638889,0.2710069){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}PK compounds\end{tabular}}}}%
     \put(0.32638889,0.32041666){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}SOP\end{tabular}}}}%
     \put(0.32638889,0.36982637){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Other N fert.\end{tabular}}}}%
-    \put(0.32638889,0.41920137){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Superphos. >35\%\end{tabular}}}}%
+    \put(0.32638889,0.41920137){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Superphos. above 35\%\end{tabular}}}}%
     \put(0.32638889,0.46861113){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}Fertilizers n.e.c.\end{tabular}}}}%
     \put(0.32638889,0.51802084){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}MAP\end{tabular}}}}%
     \put(0.32638889,0.56739585){\color[rgb]{0.2,0.2,0.2}\makebox(0,0)[rt]{\lineheight{1.25}\smash{\begin{tabular}[t]{r}UAN\end{tabular}}}}%
